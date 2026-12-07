@@ -1,0 +1,1360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shri Ram Constructions | Quality Construction Services</title>
+  <link rel="icon" type="image/x-icon" href="favicon12.ico">
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <style>
+    :root {
+    --primary: #90ee90;
+    --primary-dark: #4caf50;
+    --dark: #1a1a2e;
+    --darker: #0f0f1a;
+    --light: #f8f9fa;
+    --gray: #6c757d;
+}
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      color: #333;
+      overflow-x: hidden;
+    }
+
+    /* ========== NAVBAR ========== */
+    .navbar {
+      background: rgba(26, 26, 46, 0.95);
+      backdrop-filter: blur(10px);
+      padding: 1rem 0;
+      transition: all 0.3s ease;
+    }
+
+    .navbar.scrolled {
+      padding: 0.5rem 0;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+    }
+
+    .navbar-brand {
+      font-weight: 800;
+      font-size: 1.6rem;
+      color: #fff !important;
+    }
+
+    .navbar-brand span {
+      color: var(--primary);
+    }
+
+    .navbar-brand i {
+      color: var(--primary);
+      margin-right: 8px;
+    }
+
+    .nav-link {
+      color: rgba(255,255,255,0.85) !important;
+      font-weight: 500;
+      margin: 0 8px;
+      position: relative;
+      transition: color 0.3s;
+    }
+
+    .nav-link:hover,
+    .nav-link.active {
+      color: var(--primary) !important;
+    }
+
+    .nav-link::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 50%;
+      width: 0;
+      height: 2px;
+      background: var(--primary);
+      transition: all 0.3s;
+      transform: translateX(-50%);
+    }
+
+    .nav-link:hover::after,
+    .nav-link.active::after {
+      width: 70%;
+    }
+
+    .btn-quote {
+      background: var(--primary);
+      color: #fff;
+      border: none;
+      padding: 8px 22px;
+      border-radius: 50px;
+      font-weight: 600;
+      transition: all 0.3s;
+    }
+
+    .btn-quote:hover {
+      background: var(--primary-dark);
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(243, 156, 18, 0.4);
+      color: #fff;
+    }
+
+    /* ========== HERO ========== */
+    .hero {
+      min-height: 100vh;
+      background: linear-gradient(rgba(15,15,26,0.75), rgba(15,15,26,0.85)),
+                  url('https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1920&q=80') center/cover no-repeat;
+      display: flex;
+      align-items: center;
+      position: relative;
+      color: #fff;
+    }
+
+    .hero-content h1 {
+      font-size: 3.5rem;
+      font-weight: 800;
+      line-height: 1.2;
+      margin-bottom: 1.5rem;
+    }
+
+    .hero-content h1 span {
+      color: var(--primary);
+    }
+
+    .hero-content p {
+      font-size: 1.2rem;
+      opacity: 0.9;
+      max-width: 550px;
+      margin-bottom: 2rem;
+    }
+
+    .hero-btns .btn {
+      padding: 14px 32px;
+      font-weight: 600;
+      border-radius: 50px;
+      margin-right: 15px;
+      margin-bottom: 10px;
+    }
+
+    .btn-primary-custom {
+      background: var(--primary);
+      border: none;
+      color: #fff;
+    }
+
+    .btn-primary-custom:hover {
+      background: var(--primary-dark);
+      color: #fff;
+      transform: translateY(-3px);
+      box-shadow: 0 8px 25px rgba(243,156,18,0.4);
+    }
+
+    .btn-outline-custom {
+      border: 2px solid #fff;
+      color: #fff;
+      background: transparent;
+    }
+
+    .btn-outline-custom:hover {
+      background: #fff;
+      color: var(--dark);
+    }
+
+    .hero-stats {
+      display: flex;
+      gap: 40px;
+      margin-top: 50px;
+      flex-wrap: wrap;
+    }
+
+    .stat-item h3 {
+      font-size: 2.2rem;
+      font-weight: 700;
+      color: var(--primary);
+      margin-bottom: 0;
+    }
+
+    .stat-item p {
+      font-size: 0.95rem;
+      opacity: 0.8;
+      margin: 0;
+    }
+
+    /* ========== SECTIONS ========== */
+    section {
+      padding: 90px 0;
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 60px;
+    }
+
+    .section-title h2 {
+      font-size: 2.5rem;
+      font-weight: 700;
+      color: var(--dark);
+      margin-bottom: 15px;
+    }
+
+    .section-title h2 span {
+      color: var(--primary);
+    }
+
+    .section-title p {
+      color: var(--gray);
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    .section-badge {
+      display: inline-block;
+      background: rgba(243,156,18,0.15);
+      color: var(--primary);
+      padding: 6px 18px;
+      border-radius: 50px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 12px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    /* ========== ABOUT ========== */
+    .about-img {
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 20px 50px rgba(0,0,0,0.15);
+      position: relative;
+    }
+
+    .about-img img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.5s;
+    }
+
+    .about-img:hover img {
+      transform: scale(1.05);
+    }
+
+    .about-experience {
+      position: absolute;
+      bottom: 25px;
+      left: 25px;
+      background: var(--primary);
+      color: #fff;
+      padding: 20px 25px;
+      border-radius: 12px;
+      text-align: center;
+    }
+
+    .about-experience h3 {
+      font-size: 2.5rem;
+      font-weight: 800;
+      margin: 0;
+      line-height: 1;
+    }
+
+    .about-experience p {
+      margin: 0;
+      font-size: 0.9rem;
+    }
+
+    .about-content h3 {
+      font-size: 1.9rem;
+      font-weight: 700;
+      margin-bottom: 20px;
+      color: var(--dark);
+    }
+
+    .about-content p {
+      color: var(--gray);
+      line-height: 1.8;
+      margin-bottom: 20px;
+    }
+
+    .about-features {
+      list-style: none;
+      padding: 0;
+    }
+
+    .about-features li {
+      display: flex;
+      align-items: center;
+      margin-bottom: 12px;
+      font-weight: 500;
+    }
+
+    .about-features li i {
+      color: var(--primary);
+      font-size: 1.2rem;
+      margin-right: 12px;
+    }
+
+    /* ========== SERVICES ========== */
+    .services {
+      background: #f5f6fa;
+    }
+
+    .service-card {
+      background: #fff;
+      border-radius: 15px;
+      padding: 40px 30px;
+      text-align: center;
+      height: 100%;
+      transition: all 0.4s;
+      border: 1px solid transparent;
+      box-shadow: 0 5px 25px rgba(0,0,0,0.05);
+    }
+
+    .service-card:hover {
+      transform: translateY(-12px);
+      box-shadow: 0 20px 40px rgba(0,0,0,0.12);
+      border-color: var(--primary);
+    }
+
+    .service-icon {
+      width: 80px;
+      height: 80px;
+      background: rgba(243,156,18,0.12);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 25px;
+      transition: all 0.3s;
+    }
+
+    .service-card:hover .service-icon {
+      background: var(--primary);
+    }
+
+    .service-icon i {
+      font-size: 2rem;
+      color: var(--primary);
+      transition: color 0.3s;
+    }
+
+    .service-card:hover .service-icon i {
+      color: #fff;
+    }
+
+    .service-card h4 {
+      font-weight: 700;
+      margin-bottom: 15px;
+      color: var(--dark);
+    }
+
+    .service-card p {
+      color: var(--gray);
+      font-size: 0.95rem;
+      line-height: 1.7;
+    }
+
+    /* ========== PROJECTS ========== */
+    .project-card {
+      position: relative;
+      border-radius: 15px;
+      overflow: hidden;
+      height: 320px;
+      margin-bottom: 25px;
+      cursor: pointer;
+    }
+
+    .project-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.5s;
+    }
+
+    .project-card:hover img {
+      transform: scale(1.1);
+    }
+
+    .project-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(15,15,26,0.95) 0%, transparent 60%);
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      padding: 30px;
+      opacity: 0;
+      transition: opacity 0.4s;
+    }
+
+    .project-card:hover .project-overlay {
+      opacity: 1;
+    }
+
+    .project-overlay h5 {
+      color: #fff;
+      font-weight: 700;
+      margin-bottom: 5px;
+    }
+
+    .project-overlay span {
+      color: var(--primary);
+      font-size: 0.9rem;
+      font-weight: 500;
+    }
+
+    /* ========== WHY US ========== */
+    .why-us {
+      background: var(--dark);
+      color: #fff;
+    }
+
+    .why-us .section-title h2 {
+      color: #fff;
+    }
+
+    .why-us .section-title p {
+      color: rgba(255,255,255,0.7);
+    }
+
+    .why-card {
+      text-align: center;
+      padding: 30px 20px;
+    }
+
+    .why-card .icon-box {
+      width: 70px;
+      height: 70px;
+      background: rgba(243,156,18,0.15);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 20px;
+    }
+
+    .why-card .icon-box i {
+      font-size: 1.8rem;
+      color: var(--primary);
+    }
+
+    .why-card h5 {
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+
+    .why-card p {
+      color: rgba(255,255,255,0.7);
+      font-size: 0.95rem;
+    }
+
+    /* ========== TESTIMONIALS ========== */
+    .testimonial-card {
+      background: #fff;
+      border-radius: 15px;
+      padding: 35px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+      height: 100%;
+      border-left: 4px solid var(--primary);
+    }
+
+    .testimonial-card .stars {
+      color: var(--primary);
+      margin-bottom: 15px;
+    }
+
+    .testimonial-card p {
+      color: var(--gray);
+      font-style: italic;
+      line-height: 1.8;
+      margin-bottom: 25px;
+    }
+
+    .client-info {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+    }
+
+    .client-info img {
+      width: 55px;
+      height: 55px;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+
+    .client-info h6 {
+      margin: 0;
+      font-weight: 700;
+      color: var(--dark);
+    }
+
+    .client-info span {
+      font-size: 0.85rem;
+      color: var(--gray);
+    }
+
+    /* ========== CTA ========== */
+    .cta {
+      background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+      color: #fff;
+      padding: 70px 0;
+      text-align: center;
+    }
+
+    .cta h2 {
+      font-size: 2.3rem;
+      font-weight: 700;
+      margin-bottom: 15px;
+    }
+
+    .cta p {
+      opacity: 0.9;
+      margin-bottom: 30px;
+      font-size: 1.1rem;
+    }
+
+    .cta .btn {
+      background: #fff;
+      color: var(--primary-dark);
+      padding: 14px 40px;
+      border-radius: 50px;
+      font-weight: 700;
+      border: none;
+      transition: all 0.3s;
+    }
+
+    .cta .btn:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    }
+
+    /* ========== CONTACT ========== */
+    .contact-info-box {
+      background: var(--dark);
+      color: #fff;
+      border-radius: 15px;
+      padding: 40px;
+      height: 100%;
+    }
+
+    .contact-info-box h4 {
+      font-weight: 700;
+      margin-bottom: 25px;
+    }
+
+    .contact-item {
+      display: flex;
+      gap: 18px;
+      margin-bottom: 28px;
+    }
+
+    .contact-item i {
+      font-size: 1.4rem;
+      color: var(--primary);
+      margin-top: 3px;
+    }
+
+    .contact-item h6 {
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+
+    .contact-item p {
+      margin: 0;
+      opacity: 0.8;
+      font-size: 0.95rem;
+    }
+
+    .contact-form {
+      background: #fff;
+      border-radius: 15px;
+      padding: 40px;
+      box-shadow: 0 10px 40px rgba(0,0,0,0.08);
+    }
+
+    .contact-form .form-control,
+    .contact-form .form-select {
+      border: 1px solid #e0e0e0;
+      border-radius: 10px;
+      padding: 12px 18px;
+      font-size: 0.95rem;
+    }
+
+    .contact-form .form-control:focus,
+    .contact-form .form-select:focus {
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px rgba(243,156,18,0.15);
+    }
+
+    .contact-form .btn-submit {
+      background: var(--primary);
+      color: #fff;
+      border: none;
+      padding: 14px 40px;
+      border-radius: 50px;
+      font-weight: 600;
+      width: 100%;
+      transition: all 0.3s;
+    }
+
+    .contact-form .btn-submit:hover {
+      background: var(--primary-dark);
+      transform: translateY(-2px);
+    }
+
+    /* ========== FOOTER ========== */
+    footer {
+      background: var(--darker);
+      color: #fff;
+      padding: 70px 0 0;
+    }
+
+    footer h5 {
+      font-weight: 700;
+      margin-bottom: 25px;
+      position: relative;
+      padding-bottom: 12px;
+    }
+
+    footer h5::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 40px;
+      height: 3px;
+      background: var(--primary);
+    }
+
+    footer p {
+      color: rgba(255,255,255,0.65);
+      line-height: 1.8;
+    }
+
+    footer ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    footer ul li {
+      margin-bottom: 12px;
+    }
+
+    footer ul li a {
+      color: rgba(255,255,255,0.65);
+      text-decoration: none;
+      transition: color 0.3s;
+    }
+
+    footer ul li a:hover {
+      color: var(--primary);
+    }
+
+    .footer-social a {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 40px;
+      height: 40px;
+      background: rgba(255,255,255,0.08);
+      border-radius: 50%;
+      color: #fff;
+      margin-right: 10px;
+      transition: all 0.3s;
+      text-decoration: none;
+    }
+
+    .footer-social a:hover {
+      background: var(--primary);
+      transform: translateY(-3px);
+    }
+
+    .footer-bottom {
+      border-top: 1px solid rgba(255,255,255,0.08);
+      margin-top: 50px;
+      padding: 25px 0;
+      text-align: center;
+      color: rgba(255,255,255,0.5);
+      font-size: 0.9rem;
+    }
+
+    /* ========== BACK TO TOP ========== */
+    .back-to-top {
+      position: fixed;
+      bottom: 30px;
+      right: 30px;
+      width: 48px;
+      height: 48px;
+      background: var(--primary);
+      color: #fff;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.3rem;
+      box-shadow: 0 5px 20px rgba(243,156,18,0.4);
+      opacity: 0;
+      visibility: hidden;
+      transition: all 0.3s;
+      z-index: 999;
+      text-decoration: none;
+    }
+
+    .back-to-top.show {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    .back-to-top:hover {
+      background: var(--primary-dark);
+      color: #fff;
+      transform: translateY(-4px);
+    }
+
+    /* ========== RESPONSIVE ========== */
+    @media (max-width: 991px) {
+      .hero-content h1 {
+        font-size: 2.6rem;
+      }
+      .navbar-collapse {
+        background: var(--dark);
+        padding: 20px;
+        border-radius: 12px;
+        margin-top: 15px;
+      }
+    }
+
+    @media (max-width: 767px) {
+      .hero-content h1 {
+        font-size: 2.1rem;
+      }
+      section {
+        padding: 60px 0;
+      }
+      .section-title h2 {
+        font-size: 1.9rem;
+      }
+      .hero-stats {
+        gap: 25px;
+      }
+    }
+
+    /* Smooth scroll */
+    html {
+      scroll-behavior: smooth;
+    }
+
+    /* Animation helper */
+    .fade-up {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: all 0.6s ease;
+    }
+
+    .fade-up.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav class="navbar navbar-expand-lg fixed-top" id="mainNav">
+    <div class="container">
+      <a class="navbar-brand" href="#home">
+        <i class="bi bi-building"></i>Shri Ram <span>Constructions</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon" style="filter: invert(1);"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#testimonials">Reviews</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          <li class="nav-item ms-lg-3">
+            <a href="#contact" class="btn btn-quote">Get a Quote</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ========== HERO ========== -->
+  <section class="hero" id="home">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-7">
+          <div class="hero-content">
+            <h1>Building Your <span>Dreams</span><br>Into Reality</h1>
+            <p>We deliver high-quality residential, commercial, and industrial construction with unmatched craftsmanship, on-time delivery, and transparent communication.</p>
+            <div class="hero-btns">
+              <a href="#projects" class="btn btn-primary-custom">View Our Work</a>
+              <a href="#contact" class="btn btn-outline-custom">Free Consultation</a>
+            </div>
+            <div class="hero-stats">
+              <div class="stat-item">
+                <h3 data-count="850">0</h3>
+                <p>Projects Completed</p>
+              </div>
+              <div class="stat-item">
+                <h3 data-count="25">0</h3>
+                <p>Years Experience</p>
+              </div>
+              <div class="stat-item">
+                <h3 data-count="120">0</h3>
+                <p>Expert Workers</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT ========== -->
+  <section id="about">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6 fade-up">
+          <div class="about-img">
+            <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=800&q=80" alt="Construction Team">
+            <div class="about-experience">
+              <h3>25+</h3>
+              <p>Years of Excellence</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6 fade-up">
+          <div class="about-content">
+            <span class="section-badge">About Us</span>
+            <h3>Trusted Construction Partner Since 2005</h3>
+            <p>Shri Ram Constructions is a full-service construction company dedicated to delivering exceptional results. From concept to completion, our team of skilled professionals ensures every project meets the highest standards of quality, safety, and sustainability.</p>
+            <p>We specialize in residential homes, commercial buildings, renovations, and industrial facilities. Our commitment to excellence has earned us the trust of hundreds of satisfied clients across the region.</p>
+            <ul class="about-features">
+              <li><i class="bi bi-check-circle-fill"></i> Licensed & Fully Insured</li>
+              <li><i class="bi bi-check-circle-fill"></i> On-Time Project Delivery</li>
+              <li><i class="bi bi-check-circle-fill"></i> Transparent Pricing</li>
+              <li><i class="bi bi-check-circle-fill"></i> Eco-Friendly Building Practices</li>
+            </ul>
+            <a href="#contact" class="btn btn-primary-custom mt-3">Work With Us</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SERVICES ========== -->
+  <section class="services" id="services">
+    <div class="container">
+      <div class="section-title fade-up">
+        <span class="section-badge">What We Do</span>
+        <h2>Our <span>Services</span></h2>
+        <p>Comprehensive construction solutions tailored to your unique needs and vision.</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4 fade-up">
+          <div class="service-card">
+            <div class="service-icon"><i class="bi bi-house-door"></i></div>
+            <h4>Residential Construction</h4>
+            <p>Custom homes, apartments, and residential complexes built with precision and attention to detail for comfortable living.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 fade-up">
+          <div class="service-card">
+            <div class="service-icon"><i class="bi bi-building"></i></div>
+            <h4>Commercial Buildings</h4>
+            <p>Office spaces, retail centers, and commercial complexes designed for functionality, aesthetics, and long-term value.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 fade-up">
+          <div class="service-card">
+            <div class="service-icon"><i class="bi bi-tools"></i></div>
+            <h4>Renovations & Remodeling</h4>
+            <p>Transform your existing space with modern upgrades, extensions, and complete makeovers that enhance value.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 fade-up">
+          <div class="service-card">
+            <div class="service-icon"><i class="bi bi-gear-wide-connected"></i></div>
+            <h4>Industrial Projects</h4>
+            <p>Warehouses, factories, and industrial facilities engineered for efficiency, safety, and operational excellence.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 fade-up">
+          <div class="service-card">
+            <div class="service-icon"><i class="bi bi-pencil-square"></i></div>
+            <h4>Architecture & Design</h4>
+            <p>Creative architectural planning and interior design services that bring your vision to life with expert guidance.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 fade-up">
+          <div class="service-card">
+            <div class="service-icon"><i class="bi bi-shield-check"></i></div>
+            <h4>Project Management</h4>
+            <p>End-to-end project management ensuring timelines, budgets, and quality standards are consistently met.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PROJECTS ========== -->
+  <section id="projects">
+    <div class="container">
+      <div class="section-title fade-up">
+        <span class="section-badge">Portfolio</span>
+        <h2>Featured <span>Projects</span></h2>
+        <p>A showcase of our recent work across residential, commercial, and industrial sectors.</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4 fade-up">
+          <div class="project-card">
+            <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=600&q=80" alt="Luxury Villa">
+            <div class="project-overlay">
+              <h5>Skyline Residences</h5>
+              <span>Residential • 2024</span>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 fade-up">
+          <div class="project-card">
+            <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=600&q=80" alt="Office Tower">
+            <div class="project-overlay">
+              <h5>Horizon Tower</h5>
+              <span>Commercial • 2023</span>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 fade-up">
+          <div class="project-card">
+            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=600&q=80" alt="Modern Home">
+            <div class="project-overlay">
+              <h5>Oakwood Estate</h5>
+              <span>Residential • 2024</span>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 fade-up">
+          <div class="project-card">
+            <img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=600&q=80" alt="Apartment Complex">
+            <div class="project-overlay">
+              <h5>Green Park Apartments</h5>
+              <span>Residential • 2023</span>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 fade-up">
+          <div class="project-card">
+            <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=600&q=80" alt="Office Interior">
+            <div class="project-overlay">
+              <h5>Summit Corporate Hub</h5>
+              <span>Commercial • 2022</span>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 fade-up">
+          <div class="project-card">
+            <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=600&q=80" alt="Industrial Site">
+            <div class="project-overlay">
+              <h5>Metro Logistics Park</h5>
+              <span>Industrial • 2023</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== WHY US ========== -->
+  <section class="why-us">
+    <div class="container">
+      <div class="section-title fade-up">
+        <span class="section-badge">Why Choose Us</span>
+        <h2>What Sets Us <span>Apart</span></h2>
+        <p>We combine experience, innovation, and integrity to deliver outstanding results every time.</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-3 fade-up">
+          <div class="why-card">
+            <div class="icon-box"><i class="bi bi-award"></i></div>
+            <h5>Quality Assurance</h5>
+            <p>Every project undergoes rigorous quality checks to ensure lasting results.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3 fade-up">
+          <div class="why-card">
+            <div class="icon-box"><i class="bi bi-clock-history"></i></div>
+            <h5>On-Time Delivery</h5>
+            <p>We respect deadlines and deliver projects on schedule without compromise.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3 fade-up">
+          <div class="why-card">
+            <div class="icon-box"><i class="bi bi-people"></i></div>
+            <h5>Expert Team</h5>
+            <p>Skilled architects, engineers, and craftsmen dedicated to excellence.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3 fade-up">
+          <div class="why-card">
+            <div class="icon-box"><i class="bi bi-cash-coin"></i></div>
+            <h5>Fair Pricing</h5>
+            <p>Transparent estimates with no hidden costs — value you can trust.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== TESTIMONIALS ========== -->
+  <section id="testimonials" style="background:#f5f6fa;">
+    <div class="container">
+      <div class="section-title fade-up">
+        <span class="section-badge">Testimonials</span>
+        <h2>What Our <span>Clients</span> Say</h2>
+        <p>Real feedback from homeowners and businesses who trusted us with their projects.</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4 fade-up">
+          <div class="testimonial-card">
+            <div class="stars">
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+            </div>
+            <p>"Shri Ram Constructions transformed our vision into a stunning home. The team was professional, communicative, and delivered ahead of schedule. Highly recommended!"</p>
+            <div class="client-info">
+              <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Client">
+              <div>
+                <h6>James Carter</h6>
+                <span>Homeowner</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 fade-up">
+          <div class="testimonial-card">
+            <div class="stars">
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+            </div>
+            <p>"Our new office complex was completed on time and within budget. The quality of workmanship is outstanding. Ram is our go-to construction partner."</p>
+            <div class="client-info">
+              <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Client">
+              <div>
+                <h6>Sarah Mitchell</h6>
+                <span>CEO, Horizon Tech</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 fade-up">
+          <div class="testimonial-card">
+            <div class="stars">
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-half"></i>
+            </div>
+            <p>"From the initial consultation to the final handover, everything was seamless. They handled our warehouse expansion with expertise and care."</p>
+            <div class="client-info">
+              <img src="https://randomuser.me/api/portraits/men/67.jpg" alt="Client">
+              <div>
+                <h6>Robert Hayes</h6>
+                <span>Operations Director</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CTA ========== -->
+  <section class="cta">
+    <div class="container">
+      <h2>Ready to Start Your Project?</h2>
+      <p>Get a free consultation and detailed quote from our experts today.</p>
+      <a href="#contact" class="btn">Request a Free Quote</a>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT ========== -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-title fade-up">
+        <span class="section-badge">Get In Touch</span>
+        <h2>Contact <span>Us</span></h2>
+        <p>Have a project in mind? We'd love to hear from you. Reach out and let's build something great together.</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-lg-4 fade-up">
+          <div class="contact-info-box">
+            <h4>Contact Information</h4>
+            <div class="contact-item">
+              <i class="bi bi-geo-alt-fill"></i>
+              <div>
+                <h6>Our Office</h6>
+                <p>Shri Ram Constructions, 18 latitude mall, Pune.</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <i class="bi bi-telephone-fill"></i>
+              <div>
+                <h6>Phone</h6>
+                <p>+91 8530230666<br>+91 9766550908 </p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <i class="bi bi-envelope-fill"></i>
+              <div>
+                <h6>Email</h6>
+                <p>info@Shri Ram Constructions.com<br>projects@Shri Ram Constructions.com</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <i class="bi bi-clock-fill"></i>
+              <div>
+                <h6>Working Hours</h6>
+                <p>Mon – Fri: 9:00 AM – 8:00 PM<br>Sat: 9:00 AM – 3:00 PM</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-8 fade-up">
+          <div class="contact-form">
+            <form id="contactForm">
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label class="form-label fw-semibold">Full Name *</label>
+                  <input type="text" class="form-control" id="name" placeholder="Sam" required>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label fw-semibold">Email Address *</label>
+                  <input type="email" class="form-control" id="email" placeholder="Ram;ders@gmail.com" required>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label fw-semibold">Phone Number</label>
+                  <input type="tel" class="form-control" id="phone" placeholder="+91 8530230633">
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label fw-semibold">Service Needed</label>
+                  <select class="form-select" id="service">
+                    <option value="">Select a service</option>
+                    <option>Residential Construction</option>
+                    <option>Commercial Buildings</option>
+                    <option>Renovations & Remodeling</option>
+                    <option>Industrial Projects</option>
+                    <option>Architecture & Design</option>
+                    <option>Project Management</option>
+                  </select>
+                </div>
+                <div class="col-12">
+                  <label class="form-label fw-semibold">Project Details *</label>
+                  <textarea class="form-control" id="message" rows="5" placeholder="Tell us about your project..." required></textarea>
+                </div>
+                <div class="col-12">
+                  <button type="submit" class="btn btn-submit">Send Message <i class="bi bi-send ms-2"></i></button>
+                </div>
+              </div>
+            </form>
+            <div id="formSuccess" class="alert alert-success mt-3 d-none" role="alert">
+              <i class="bi bi-check-circle-fill me-2"></i>Thank you! Your message has been sent. We'll get back to you shortly.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer>
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <h5><i class="bi bi-building me-2" style="color:var(--primary)"></i>Shri Ram Constructions</h5>
+          <p>Building excellence since 1999. We turn visions into structures that stand the test of time with quality craftsmanship and dedicated service.</p>
+          <div class="footer-social mt-3">
+            <a href="#"><i class="bi bi-facebook"></i></a>
+            <a href="#"><i class="bi bi-twitter-x"></i></a>
+            <a href="#"><i class="bi bi-instagram"></i></a>
+            <a href="#"><i class="bi bi-linkedin"></i></a>
+            <a href="#"><i class="bi bi-youtube"></i></a>
+          </div>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h5>Quick Links</h5>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-3">
+          <h5>Services</h5>
+          <ul>
+            <li><a href="#services">Residential</a></li>
+            <li><a href="#services">Commercial</a></li>
+            <li><a href="#services">Renovations</a></li>
+            <li><a href="#services">Industrial</a></li>
+            <li><a href="#services">Architecture</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-3">
+          <h5>Newsletter</h5>
+          <p>Subscribe for construction tips, project updates, and exclusive offers.</p>
+          <form class="d-flex gap-2 mt-3" id="newsletterForm">
+            <input type="email" class="form-control form-control-sm" placeholder="Your email" required style="border-radius:50px;padding:10px 18px;">
+            <button type="submit" class="btn btn-primary-custom btn-sm" style="border-radius:50px;padding:8px 18px;white-space:nowrap;">Subscribe</button>
+          </form>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="mb-0">&copy; 2026 Shri Ram Constructions. All rights reserved. | Designed with <i class="bi bi-heart-fill" style="color:var(--primary)"></i> for quality construction.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <a href="#home" class="back-to-top" id="backToTop"><i class="bi bi-arrow-up"></i></a>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script>
+    // ========== Navbar Scroll Effect ==========
+    const navbar = document.getElementById('mainNav');
+    const backToTop = document.getElementById('backToTop');
+
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 80) {
+        navbar.classList.add('scrolled');
+        backToTop.classList.add('show');
+      } else {
+        navbar.classList.remove('scrolled');
+        backToTop.classList.remove('show');
+      }
+
+      // Active nav link on scroll
+      const sections = document.querySelectorAll('section[id]');
+      let current = '';
+      sections.forEach(section => {
+        const sectionTop = section.offsetTop - 120;
+        if (window.scrollY >= sectionTop) {
+          current = section.getAttribute('id');
+        }
+      });
+      document.querySelectorAll('.nav-link').forEach(link => {
+        link.classList.remove('active');
+        if (link.getAttribute('href') === '#' + current) {
+          link.classList.add('active');
+        }
+      });
+    });
+
+    // ========== Counter Animation ==========
+    function animateCounters() {
+      const counters = document.querySelectorAll('[data-count]');
+      counters.forEach(counter => {
+        const target = +counter.getAttribute('data-count');
+        const duration = 2000;
+        const step = target / (duration / 16);
+        let current = 0;
+        const timer = setInterval(() => {
+          current += step;
+          if (current >= target) {
+            counter.textContent = target + (target >= 100 ? '+' : '+');
+            clearInterval(timer);
+          } else {
+            counter.textContent = Math.floor(current);
+          }
+        }, 16);
+      });
+    }
+
+    // Trigger counters when hero is visible
+    let countersStarted = false;
+    const heroObserver = new IntersectionObserver((entries) => {
+      if (entries[0].isIntersecting && !countersStarted) {
+        countersStarted = true;
+        animateCounters();
+      }
+    }, { threshold: 0.5 });
+    heroObserver.observe(document.querySelector('.hero-stats'));
+
+    // ========== Fade-up Animation on Scroll ==========
+    const fadeElements = document.querySelectorAll('.fade-up');
+    const fadeObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.15, rootMargin: '0px 0px -50px 0px' });
+
+    fadeElements.forEach(el => fadeObserver.observe(el));
+
+    // ========== Contact Form ==========
+    document.getElementById('contactForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const message = document.getElementById('message').value.trim();
+
+      if (!name || !email || !message) {
+        alert('Please fill in all required fields.');
+        return;
+      }
+
+      // Simulate form submission
+      document.getElementById('formSuccess').classList.remove('d-none');
+      this.reset();
+      setTimeout(() => {
+        document.getElementById('formSuccess').classList.add('d-none');
+      }, 5000);
+    });
+
+    // ========== Newsletter Form ==========
+    document.getElementById('newsletterForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      alert('Thank you for subscribing to our newsletter!');
+      this.reset();
+    });
+
+    // ========== Smooth close mobile menu on link click ==========
+    document.querySelectorAll('.navbar-nav .nav-link, .btn-quote').forEach(link => {
+      link.addEventListener('click', () => {
+        const collapse = document.querySelector('.navbar-collapse');
+        if (collapse.classList.contains('show')) {
+          new bootstrap.Collapse(collapse).hide();
+        }
+      });
+    });
+  </script>
+</body>
+</html>
